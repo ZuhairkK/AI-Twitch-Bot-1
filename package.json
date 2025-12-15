@@ -1,0 +1,31 @@
+{
+  "name": "ai-twitch-bot",
+  "version": "1.0.0",
+  "description": "An AI-powered Twitch bot that listens to streams and moderates chat",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "twitch",
+    "bot",
+    "ai",
+    "chat",
+    "moderation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "tmi.js": "^1.8.5",
+    "openai": "^4.24.0",
+    "dotenv": "^16.3.1",
+    "axios": "^1.6.2",
+    "fluent-ffmpeg": "^2.1.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
